@@ -1,0 +1,81 @@
+[
+  {
+    "ContainingType": "PaymentHistorySystem.Api.Controllers.PaymentHistoriesController",
+    "Method": "GetAll",
+    "RelativePath": "api/PaymentHistories",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PaymentHistorySystem.Api.Controllers.PaymentHistoriesController",
+    "Method": "Create",
+    "RelativePath": "api/PaymentHistories",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "PaymentHistorySystem.Api.DTOs.PaymentHistoryCreateDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PaymentHistorySystem.Api.Controllers.PaymentHistoriesController",
+    "Method": "GetById",
+    "RelativePath": "api/PaymentHistories/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PaymentHistorySystem.Api.Controllers.PaymentHistoriesController",
+    "Method": "Update",
+    "RelativePath": "api/PaymentHistories/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "PaymentHistorySystem.Api.DTOs.PaymentHistoryUpdateDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PaymentHistorySystem.Api.Controllers.PaymentHistoriesController",
+    "Method": "Delete",
+    "RelativePath": "api/PaymentHistories/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
